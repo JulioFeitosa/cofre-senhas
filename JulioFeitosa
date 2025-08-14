@@ -1,0 +1,18 @@
+# Vá até a pasta do projeto
+cd caminho/para/cofre-senhas
+
+# Inicializar repositório Git
+git init
+
+# Adicionar todos os arquivos
+git add .
+
+# Salvar alterações
+git commit -m "Primeiro commit: sistema completo de cofre de senhas"
+
+# Conectar ao repositório remoto (substitua JulioFeitosa)
+git remote add origin https://github.com/JulioFeitosa/cofre-senhas.git
+
+# Enviar ao GitHub
+git branch -M main
+git push -u origin main
